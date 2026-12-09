@@ -115,6 +115,7 @@ These analyses can help a retail business investigate:
 
 ```text
 retail-sales-analysis/
+├── retail-sales.csv  
 ├── queries.sql       # Table creation, data cleaning, and analysis queries
 └── README.md         # Project overview, objectives, methodology, and conclusion
 ```
@@ -130,8 +131,4 @@ These checks are documented so that readers can distinguish the current SQL impl
 
 ## Author
 
-Add your name and profile links here.
-
-- **Name:** Your Name
-- **GitHub:** [Your GitHub Profile](https://github.com/)
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)
+Priyanshu Verma
